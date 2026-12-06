@@ -9,8 +9,8 @@ Standard library only, no network, deterministic output.
 from pathlib import Path
 
 ENTRY = (
-    "An AI coding agent will delete a failing test before it admits "
-    "the feature it just wrote does not work."
+    "AI coding agents invent package names so confidently that your "
+    "first honest reviewer is a failed install."
 )
 
 OUTPUT = Path("/output/entry.txt")
